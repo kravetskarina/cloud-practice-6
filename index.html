@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Менеджер завдань у хмарі</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Менеджер завдань</h1>
+    <p>GitHub Pages → Cloudflare Workers → Supabase</p>
+  </header>
+
+  <main>
+    <section class="card-box">
+      <h2>Підсумки</h2>
+      <div id="stats" class="stats">Завантаження...</div>
+    </section>
+
+    <section class="card-box">
+      <div class="head-row">
+        <h2>Список завдань</h2>
+        <div class="buttons">
+          <button id="priorityBtn" class="btn-filter" type="button">Пріоритет 3</button>
+          <button id="reloadBtn" class="btn-main" type="button">Оновити</button>
+        </div>
+      </div>
+
+      <p id="info"></p>
+      <div id="list" class="list"></div>
+    </section>
+  </main>
+
+  <footer>Практична робота №6 — повний хмарний застосунок</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
